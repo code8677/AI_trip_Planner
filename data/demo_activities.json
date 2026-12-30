@@ -1,0 +1,232 @@
+{
+  "note": "DEMO sample attractions and estimated activity costs. OpenStreetMap does not supply ticket prices; all costs are rough estimates.",
+  "cities": {
+    "goa": [
+      {
+        "name": "Baga & Calangute Beach (DEMO)",
+        "category": "Relaxation",
+        "description": "Lively shoreline popular for sunsets, beach walks, and water sports.",
+        "estimated_cost": 0,
+        "duration_hours": 3.0
+      },
+      {
+        "name": "Fort Aguada (DEMO)",
+        "category": "Sightseeing",
+        "description": "17th-century Portuguese sea fort overlooking the Arabian Sea.",
+        "estimated_cost": 50,
+        "duration_hours": 2.0
+      },
+      {
+        "name": "Water Sports at Candolim (DEMO)",
+        "category": "Adventure",
+        "description": "Parasailing, jet ski, or banana boat ride package (estimate).",
+        "estimated_cost": 1500,
+        "duration_hours": 2.5
+      },
+      {
+        "name": "Old Goa Churches & Heritage Walk (DEMO)",
+        "category": "Sightseeing",
+        "description": "Explore Basilica of Bom Jesus and Se Cathedral architecture.",
+        "estimated_cost": 100,
+        "duration_hours": 2.5
+      },
+      {
+        "name": "Fontainhas Latin Quarter Walk (DEMO)",
+        "category": "Culture",
+        "description": "Colourful Portuguese-era streets, art galleries, and bakeries in Panaji.",
+        "estimated_cost": 200,
+        "duration_hours": 2.0
+      },
+      {
+        "name": "Local Goan Seafood Shack (DEMO)",
+        "category": "Food",
+        "description": "Traditional Goan fish curry, xacuti, and bebinca tasting (estimate).",
+        "estimated_cost": 700,
+        "duration_hours": 1.5
+      },
+      {
+        "name": "Anjuna Flea Market (DEMO)",
+        "category": "Shopping",
+        "description": "Vibrant market for handicrafts, apparel, and souvenirs.",
+        "estimated_cost": 500,
+        "duration_hours": 2.0
+      },
+      {
+        "name": "Dudhsagar Falls Excursion (DEMO)",
+        "category": "Adventure",
+        "description": "Scenic tiered waterfall jeep/entry excursion in Mollem (estimate).",
+        "estimated_cost": 1200,
+        "duration_hours": 4.5
+      }
+    ],
+    "jaipur": [
+      {
+        "name": "Amber Fort (DEMO)",
+        "category": "Sightseeing",
+        "description": "Hilltop sandstone and marble fort with panoramic views.",
+        "estimated_cost": 200,
+        "duration_hours": 3.0
+      },
+      {
+        "name": "Hawa Mahal & Old City Walk (DEMO)",
+        "category": "Sightseeing",
+        "description": "Iconic Palace of Winds and bustling Johari Bazaar lanes.",
+        "estimated_cost": 100,
+        "duration_hours": 2.0
+      },
+      {
+        "name": "City Palace & Jantar Mantar (DEMO)",
+        "category": "Culture",
+        "description": "Royal residence museum and historic astronomical observatory.",
+        "estimated_cost": 400,
+        "duration_hours": 3.0
+      },
+      {
+        "name": "Nahargarh Fort Sunset Trek (DEMO)",
+        "category": "Adventure",
+        "description": "Evening hike and viewpoint overlooking the illuminated Pink City.",
+        "estimated_cost": 150,
+        "duration_hours": 2.5
+      },
+      {
+        "name": "Rajasthani Thali Dinner (DEMO)",
+        "category": "Food",
+        "description": "Authentic dal baati churma and traditional cultural dining (estimate).",
+        "estimated_cost": 800,
+        "duration_hours": 2.0
+      },
+      {
+        "name": "Bapu Bazaar Shopping (DEMO)",
+        "category": "Shopping",
+        "description": "Block-printed textiles, juttis, and blue pottery souvenirs.",
+        "estimated_cost": 500,
+        "duration_hours": 2.0
+      }
+    ],
+    "mumbai": [
+      {
+        "name": "Gateway of India & Marine Drive (DEMO)",
+        "category": "Sightseeing",
+        "description": "Historic waterfront arch and sunset promenade along Back Bay.",
+        "estimated_cost": 0,
+        "duration_hours": 2.5
+      },
+      {
+        "name": "Elephanta Caves Ferry Tour (DEMO)",
+        "category": "Culture",
+        "description": "UNESCO rock-cut caves reached via harbour ferry.",
+        "estimated_cost": 350,
+        "duration_hours": 4.0
+      },
+      {
+        "name": "Sanjay Gandhi National Park Trail (DEMO)",
+        "category": "Adventure",
+        "description": "Morning nature trail and Kanheri Caves exploration.",
+        "estimated_cost": 250,
+        "duration_hours": 3.5
+      },
+      {
+        "name": "Street Food Walk at Chowpatty (DEMO)",
+        "category": "Food",
+        "description": "Pav bhaji, vada pav, and local chaat tasting (estimate).",
+        "estimated_cost": 450,
+        "duration_hours": 1.5
+      },
+      {
+        "name": "Colaba Causeway Market (DEMO)",
+        "category": "Shopping",
+        "description": "Bustling heritage market for crafts, books, and cafes.",
+        "estimated_cost": 400,
+        "duration_hours": 2.0
+      },
+      {
+        "name": "Bandra Bandstand Relaxation (DEMO)",
+        "category": "Relaxation",
+        "description": "Breezy coastal promenade lined with specialty cafes.",
+        "estimated_cost": 250,
+        "duration_hours": 2.0
+      }
+    ],
+    "kochi": [
+      {
+        "name": "Fort Kochi Chinese Fishing Nets (DEMO)",
+        "category": "Sightseeing",
+        "description": "Iconic cantilevered fishing nets along the waterfront promenade.",
+        "estimated_cost": 0,
+        "duration_hours": 2.0
+      },
+      {
+        "name": "Alleppey Backwaters Houseboat Day Trip (DEMO)",
+        "category": "Relaxation",
+        "description": "Shared day cruise through scenic palm-fringed canals (estimate).",
+        "estimated_cost": 1400,
+        "duration_hours": 5.0
+      },
+      {
+        "name": "Kathakali Cultural Performance (DEMO)",
+        "category": "Culture",
+        "description": "Traditional Kerala dance-drama evening show (estimate).",
+        "estimated_cost": 500,
+        "duration_hours": 2.0
+      },
+      {
+        "name": "Kerala Sadya & Spice Cafe (DEMO)",
+        "category": "Food",
+        "description": "Coastal Malabar seafood and traditional banana-leaf lunch (estimate).",
+        "estimated_cost": 650,
+        "duration_hours": 1.5
+      },
+      {
+        "name": "Jew Town & Spice Market (DEMO)",
+        "category": "Shopping",
+        "description": "Historic lane known for spices, antiques, and local boutiques.",
+        "estimated_cost": 350,
+        "duration_hours": 2.0
+      }
+    ]
+  },
+  "default_templates": [
+    {
+      "name": "Old Town Heritage Walk (DEMO)",
+      "category": "Sightseeing",
+      "description": "Guided or self-paced tour of historic landmarks and town square.",
+      "estimated_cost": 150,
+      "duration_hours": 2.5
+    },
+    {
+      "name": "Local Culinary Street Tour (DEMO)",
+      "category": "Food",
+      "description": "Sample signature regional dishes and popular local cafes (estimate).",
+      "estimated_cost": 600,
+      "duration_hours": 2.0
+    },
+    {
+      "name": "Panoramic Viewpoint & Nature Trail (DEMO)",
+      "category": "Adventure",
+      "description": "Outdoor hike or scenic overlook visit near the city.",
+      "estimated_cost": 300,
+      "duration_hours": 3.0
+    },
+    {
+      "name": "City Museum & Art Gallery (DEMO)",
+      "category": "Culture",
+      "description": "Overview of local history, crafts, and contemporary art.",
+      "estimated_cost": 200,
+      "duration_hours": 2.0
+    },
+    {
+      "name": "Central Bazaar Evening Stroll (DEMO)",
+      "category": "Shopping",
+      "description": "Browse local handicrafts, apparel, and souvenir shops.",
+      "estimated_cost": 400,
+      "duration_hours": 2.0
+    },
+    {
+      "name": "Riverside / Park Sunset Unwind (DEMO)",
+      "category": "Relaxation",
+      "description": "Relaxed evening stroll and coffee stop at a scenic park.",
+      "estimated_cost": 100,
+      "duration_hours": 1.5
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "note": "DEMO sample flight data for development/offline testing only. Not real-time fares or availability.",
+  "routes": {
+    "DEL-GOI": [
+      {
+        "airline": "IndiGo (DEMO)",
+        "flight_number": "6E-DEMO-101",
+        "departure": "06:30",
+        "arrival": "09:10",
+        "duration": "2h 40m",
+        "stops": 0,
+        "price_per_person": 4600
+      },
+      {
+        "airline": "Air India (DEMO)",
+        "flight_number": "AI-DEMO-204",
+        "departure": "11:15",
+        "arrival": "13:55",
+        "duration": "2h 40m",
+        "stops": 0,
+        "price_per_person": 5400
+      },
+      {
+        "airline": "Akasa Air (DEMO)",
+        "flight_number": "QP-DEMO-308",
+        "departure": "16:40",
+        "arrival": "20:05",
+        "duration": "3h 25m",
+        "stops": 1,
+        "price_per_person": 3900
+      }
+    ],
+    "DEL-BOM": [
+      {
+        "airline": "IndiGo (DEMO)",
+        "flight_number": "6E-DEMO-401",
+        "departure": "07:00",
+        "arrival": "09:15",
+        "duration": "2h 15m",
+        "stops": 0,
+        "price_per_person": 4800
+      },
+      {
+        "airline": "Air India (DEMO)",
+        "flight_number": "AI-DEMO-502",
+        "departure": "13:20",
+        "arrival": "15:35",
+        "duration": "2h 15m",
+        "stops": 0,
+        "price_per_person": 5600
+      },
+      {
+        "airline": "SpiceJet (DEMO)",
+        "flight_number": "SG-DEMO-611",
+        "departure": "19:10",
+        "arrival": "21:30",
+        "duration": "2h 20m",
+        "stops": 0,
+        "price_per_person": 4200
+      }
+    ],
+    "DEL-JAI": [
+      {
+        "airline": "IndiGo (DEMO)",
+        "flight_number": "6E-DEMO-705",
+        "departure": "08:00",
+        "arrival": "09:05",
+        "duration": "1h 05m",
+        "stops": 0,
+        "price_per_person": 2800
+      },
+      {
+        "airline": "Air India Express (DEMO)",
+        "flight_number": "IX-DEMO-712",
+        "departure": "14:15",
+        "arrival": "15:25",
+        "duration": "1h 10m",
+        "stops": 0,
+        "price_per_person": 2400
+      },
+      {
+        "airline": "Air India (DEMO)",
+        "flight_number": "AI-DEMO-729",
+        "departure": "18:30",
+        "arrival": "19:35",
+        "duration": "1h 05m",
+        "stops": 0,
+        "price_per_person": 3500
+      }
+    ],
+    "BLR-GOI": [
+      {
+        "airline": "IndiGo (DEMO)",
+        "flight_number": "6E-DEMO-811",
+        "departure": "07:45",
+        "arrival": "09:00",
+        "duration": "1h 15m",
+        "stops": 0,
+        "price_per_person": 3200
+      },
+      {
+        "airline": "Akasa Air (DEMO)",
+        "flight_number": "QP-DEMO-825",
+        "departure": "12:30",
+        "arrival": "13:45",
+        "duration": "1h 15m",
+        "stops": 0,
+        "price_per_person": 2900
+      },
+      {
+        "airline": "Air India Express (DEMO)",
+        "flight_number": "IX-DEMO-834",
+        "departure": "17:50",
+        "arrival": "19:10",
+        "duration": "1h 20m",
+        "stops": 0,
+        "price_per_person": 3600
+      }
+    ],
+    "BOM-GOI": [
+      {
+        "airline": "IndiGo (DEMO)",
+        "flight_number": "6E-DEMO-901",
+        "departure": "06:50",
+        "arrival": "08:00",
+        "duration": "1h 10m",
+        "stops": 0,
+        "price_per_person": 3100
+      },
+      {
+        "airline": "Air India (DEMO)",
+        "flight_number": "AI-DEMO-912",
+        "departure": "12:10",
+        "arrival": "13:20",
+        "duration": "1h 10m",
+        "stops": 0,
+        "price_per_person": 3800
+      },
+      {
+        "airline": "Akasa Air (DEMO)",
+        "flight_number": "QP-DEMO-923",
+        "departure": "18:20",
+        "arrival": "19:35",
+        "duration": "1h 15m",
+        "stops": 0,
+        "price_per_person": 2750
+      }
+    ],
+    "DEL-COK": [
+      {
+        "airline": "IndiGo (DEMO)",
+        "flight_number": "6E-DEMO-315",
+        "departure": "06:15",
+        "arrival": "09:30",
+        "duration": "3h 15m",
+        "stops": 0,
+        "price_per_person": 5900
+      },
+      {
+        "airline": "Air India (DEMO)",
+        "flight_number": "AI-DEMO-327",
+        "departure": "13:05",
+        "arrival": "16:25",
+        "duration": "3h 20m",
+        "stops": 0,
+        "price_per_person": 6600
+      },
+      {
+        "airline": "Air India Express (DEMO)",
+        "flight_number": "IX-DEMO-341",
+        "departure": "20:10",
+        "arrival": "23:40",
+        "duration": "3h 30m",
+        "stops": 1,
+        "price_per_person": 5100
+      }
+    ]
+  },
+  "default_templates": [
+    {
+      "airline": "IndiGo (DEMO)",
+      "flight_number": "6E-DEMO-001",
+      "departure": "07:30",
+      "arrival": "09:50",
+      "duration": "2h 20m",
+      "stops": 0,
+      "price_per_person": 4500
+    },
+    {
+      "airline": "Akasa Air (DEMO)",
+      "flight_number": "QP-DEMO-002",
+      "departure": "12:45",
+      "arrival": "15:10",
+      "duration": "2h 25m",
+      "stops": 0,
+      "price_per_person": 3950
+    },
+    {
+      "airline": "Air India (DEMO)",
+      "flight_number": "AI-DEMO-003",
+      "departure": "18:00",
+      "arrival": "20:20",
+      "duration": "2h 20m",
+      "stops": 0,
+      "price_per_person": 5300
+    }
+  ]
+}

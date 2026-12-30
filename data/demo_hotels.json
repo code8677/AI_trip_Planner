@@ -1,0 +1,169 @@
+{
+  "note": "DEMO sample hotel data for development/offline testing only. Ratings and prices are illustrative placeholders.",
+  "cities": {
+    "goa": [
+      {
+        "name": "Palm Breeze Budget Inn (DEMO)",
+        "hotel_type": "Budget",
+        "price_per_night": 2200,
+        "rating": 4.0,
+        "address": "Calangute Road, North Goa",
+        "amenities": ["Wi-Fi", "Breakfast", "AC"]
+      },
+      {
+        "name": "Coastal Retreat Resort (DEMO)",
+        "hotel_type": "Mid-range",
+        "price_per_night": 4200,
+        "rating": 4.3,
+        "address": "Candolim Beach Stretch, North Goa",
+        "amenities": ["Pool", "Wi-Fi", "Breakfast", "Beach Access"]
+      },
+      {
+        "name": "Azure Horizon Suites (DEMO)",
+        "hotel_type": "Luxury",
+        "price_per_night": 8500,
+        "rating": 4.7,
+        "address": "Dona Paula, Panaji, Goa",
+        "amenities": ["Pool", "Spa", "Sea View", "Breakfast", "Airport Shuttle"]
+      },
+      {
+        "name": "Sunset Hostel & Stay (DEMO)",
+        "hotel_type": "Budget",
+        "price_per_night": 1400,
+        "rating": 3.9,
+        "address": "Anjuna Market Lane, North Goa",
+        "amenities": ["Wi-Fi", "Common Lounge", "Scooter Rental Desk"]
+      }
+    ],
+    "mumbai": [
+      {
+        "name": "Harbour View Express Stay (DEMO)",
+        "hotel_type": "Budget",
+        "price_per_night": 2800,
+        "rating": 3.9,
+        "address": "Andheri East, Mumbai",
+        "amenities": ["Wi-Fi", "AC", "24x7 Front Desk"]
+      },
+      {
+        "name": "Marine Promenade Hotel (DEMO)",
+        "hotel_type": "Mid-range",
+        "price_per_night": 5200,
+        "rating": 4.3,
+        "address": "Colaba, South Mumbai",
+        "amenities": ["Wi-Fi", "Breakfast", "Fitness Center"]
+      },
+      {
+        "name": "Gateway Grand Palace (DEMO)",
+        "hotel_type": "Luxury",
+        "price_per_night": 10500,
+        "rating": 4.8,
+        "address": "Nariman Point, Mumbai",
+        "amenities": ["Sea View", "Pool", "Spa", "Fine Dining"]
+      }
+    ],
+    "jaipur": [
+      {
+        "name": "Pink City Haveli Stay (DEMO)",
+        "hotel_type": "Budget",
+        "price_per_night": 1800,
+        "rating": 4.1,
+        "address": "Bani Park, Jaipur",
+        "amenities": ["Wi-Fi", "Rooftop Cafe", "AC"]
+      },
+      {
+        "name": "Amber Courtyard Heritage (DEMO)",
+        "hotel_type": "Mid-range",
+        "price_per_night": 3800,
+        "rating": 4.4,
+        "address": "MI Road, Jaipur",
+        "amenities": ["Pool", "Heritage Decor", "Breakfast", "Wi-Fi"]
+      },
+      {
+        "name": "Rajputana Royal Retreat (DEMO)",
+        "hotel_type": "Luxury",
+        "price_per_night": 9200,
+        "rating": 4.8,
+        "address": "Civil Lines, Jaipur",
+        "amenities": ["Spa", "Pool", "Courtyard Garden", "Breakfast"]
+      }
+    ],
+    "kochi": [
+      {
+        "name": "Fort Breeze Guesthouse (DEMO)",
+        "hotel_type": "Budget",
+        "price_per_night": 1900,
+        "rating": 4.1,
+        "address": "Fort Kochi, Kerala",
+        "amenities": ["Wi-Fi", "Breakfast", "AC"]
+      },
+      {
+        "name": "Backwater Harbour Inn (DEMO)",
+        "hotel_type": "Mid-range",
+        "price_per_night": 4100,
+        "rating": 4.4,
+        "address": "Marine Drive, Ernakulam, Kochi",
+        "amenities": ["Waterfront View", "Breakfast", "Pool", "Wi-Fi"]
+      },
+      {
+        "name": "Malabar Lagoon Resort (DEMO)",
+        "hotel_type": "Luxury",
+        "price_per_night": 8900,
+        "rating": 4.7,
+        "address": "Willingdon Island, Kochi",
+        "amenities": ["Spa", "Infinity Pool", "Ayurveda Center", "Fine Dining"]
+      }
+    ],
+    "delhi": [
+      {
+        "name": "Capital Transit Inn (DEMO)",
+        "hotel_type": "Budget",
+        "price_per_night": 2300,
+        "rating": 3.8,
+        "address": "Karol Bagh, New Delhi",
+        "amenities": ["Wi-Fi", "Metro Access", "AC"]
+      },
+      {
+        "name": "Connaught Classic Suites (DEMO)",
+        "hotel_type": "Mid-range",
+        "price_per_night": 4600,
+        "rating": 4.3,
+        "address": "Connaught Place, New Delhi",
+        "amenities": ["Breakfast", "Wi-Fi", "Gym"]
+      },
+      {
+        "name": "Lutyens Imperial Residency (DEMO)",
+        "hotel_type": "Luxury",
+        "price_per_night": 9800,
+        "rating": 4.8,
+        "address": "Chanakyapuri, New Delhi",
+        "amenities": ["Spa", "Pool", "Concierge", "Fine Dining"]
+      }
+    ]
+  },
+  "default_templates": [
+    {
+      "name": "City Centre Budget Lodge (DEMO)",
+      "hotel_type": "Budget",
+      "price_per_night": 2000,
+      "rating": 3.9,
+      "address": "Central District",
+      "amenities": ["Wi-Fi", "AC"]
+    },
+    {
+      "name": "Traveller Comfort Hotel (DEMO)",
+      "hotel_type": "Mid-range",
+      "price_per_night": 3900,
+      "rating": 4.2,
+      "address": "Downtown Area",
+      "amenities": ["Wi-Fi", "Breakfast", "AC"]
+    },
+    {
+      "name": "Grand Signature Resort (DEMO)",
+      "hotel_type": "Luxury",
+      "price_per_night": 8200,
+      "rating": 4.7,
+      "address": "Scenic Quarter",
+      "amenities": ["Pool", "Spa", "Breakfast", "Airport Transfer"]
+    }
+  ]
+}
